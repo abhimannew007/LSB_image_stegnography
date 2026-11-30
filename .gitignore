@@ -1,0 +1,16 @@
+# ---- Compiled output ----
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# ---- Generated steganography output ----
+*_out.bmp
+
+# ---- Editor / OS junk ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
